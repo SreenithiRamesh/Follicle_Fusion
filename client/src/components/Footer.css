@@ -1,0 +1,14 @@
+/* Footer.css */
+.footer-container {
+  background-color: #bae6fd; /* Your custom blue */
+  padding: 1rem 0;
+  text-align: center;
+  color: white;
+
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}

@@ -1,0 +1,45 @@
+/* Header Component Styles - Light Sky Blue Theme */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e0f2fe; /* very light sky blue */
+    color: #0369a1; /* text: medium sky blue */
+    padding: 20px 40px;
+    box-shadow: 0 4px 12px rgba(96, 165, 250, 0.4); /* light blue shadow */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #0284c7; /* strong sky blue */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.15);
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #0369a1; /* text color */
+    text-decoration: none;
+    padding: 10px 15px;
+    background: #bae6fd; /* light sky blue */
+    border-radius: 8px;
+    font-weight: 500;
+    border: 1px solid #60a5fa;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.nav-links li a:hover {
+    background: #60a5fa; /* sky blue on hover */
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(96, 165, 250, 0.5);
+}

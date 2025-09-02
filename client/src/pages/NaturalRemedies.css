@@ -1,0 +1,69 @@
+/* src/pages/NaturalRemedies.css */
+
+.remedies-container {
+  background-color: #E3F2FD;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.remedies-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0D47A1;
+  margin-bottom: 2rem;
+}
+
+.remedies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.remedy-card {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.remedy-card:hover {
+  transform: scale(1.05);
+}
+
+.remedy-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.remedy-name {
+  color: #1565C0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.remedy-card p {
+  color: #333;
+  font-size: 0.95rem;
+  margin: 0.25rem 0;
+}
+
+.remedy-info {
+  
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #444;
+  margin: 0.3rem 0;
+ 
+}
+
+.icon {
+  color: #1976D2; /* blue accent */
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
